@@ -1,16 +1,16 @@
-# Biodiversity, Governance and Resilience: Global Literature Analysis
+# Sustainability through Governance, Resilience, and Biodiversity
 
 
 ## Overview
 
 
-This repository contains the data, code and analytical materials associated with the study:
+This repository contains the data, computational code and analytical materials associated with the study:
 
 
 **Sustainability through Governance, Resilience, and Biodiversity**
 
 
-The study provides a global quantitative analysis of scientific research at the intersection of **biodiversity, governance and resilience (BGR)** over the period from **1 January 2000 to 1 August 2026**.
+The study provides a global quantitative analysis of scientific research at the intersection of **biodiversity, governance and resilience (BGR)** for the period from **1 January 2000 to 1 August 2026**.
 
 
 The literature search was conducted using Google Scholar with the exact search string:
@@ -19,10 +19,10 @@ The literature search was conducted using Google Scholar with the exact search s
 > "Biodiversity, Governance, Resilience"
 
 
-An initial set of **10,800 records** was manually screened. The final analytical corpus comprises **1,475 English-language, peer-reviewed journal articles**.
+An initial **10,800 records** were manually screened. The final analytical corpus comprised **1,475 English-language, peer-reviewed journal articles**.
 
 
-The literature-identification process was conducted manually, whereas subsequent data processing, bibliographic enrichment, text classification, statistical analysis, network analysis and visualization were implemented computationally in Python.
+The literature identification and screening process was conducted manually, whereas subsequent data processing, bibliographic enrichment, text classification, statistical analysis, network analysis and visualization were implemented computationally in Python.
 
 
 ---
@@ -50,36 +50,26 @@ Email: ebrahimi1393@ut.ac.ir
 
 
 ```text
-BGR-literature-analysis/
+Sustainability-through-Governance-Resilience-and-Biodiversity/
 │
 ├── README.md
-│
-├── code/
-│   └── Data & Results.py
-│
-├── data/
-│   ├── Data.txt
-│   ├── My EndNote Library.enl
-│   ├── Phase1.xlsx
-│   ├── Phase2.xlsx
-│   ├── Phase3.xlsx
-│   └── Final_Dataset.xlsx
-│
-└── results/
-    ├── figures/
-    ├── tables/
-    └── supplementary/
-code/
+└── BGR_Study_Materials.zip
 
-Contains the main Python script used for data processing, bibliographic enrichment, text mining, analytical dataset construction, statistical analysis, network analysis and visualization.
+The compressed archive contains the principal data and computational materials associated with the study.
 
-data/
+Study materials
 
-Contains the bibliographic source materials, intermediate datasets and final analytical dataset used in the study.
+The archive contains:
 
-results/
+Data & Results.py
+Data.txt
+Phase1.xlsx
+Phase2.xlsx
+Phase3.xlsx
+Final_Dataset.xlsx
+My EndNote Library.enl
 
-Contains the outputs generated from the analytical pipeline, including figures, tables and supplementary materials.
+These files represent the source bibliographic corpus, intermediate processing stages, final analytical dataset and computational workflow used in the study.
 
 Literature identification and screening
 
@@ -99,21 +89,15 @@ The complete literature identification and screening process was conducted manua
 
 The initial search and screening process comprised 10,800 records. Following manual relevance and eligibility assessment and duplicate removal using EndNote, the final analytical corpus comprised 1,475 English-language, peer-reviewed journal articles.
 
-Literature corpus
+Analytical workflow
 
-The final EndNote library contains the publications retained in the analytical corpus together with their available bibliographic information and article abstracts.
-
-No full-text article collection was required for the analytical workflow. The repository is therefore intended primarily to provide the bibliographic corpus, abstracts, processed datasets and computational procedures underlying the study.
-
-Analytical pipeline
-
-The computational workflow was developed as Pipeline Version 1.0.0.
+The computational workflow was developed in Python as Pipeline Version 1.0.0.
 
 The main analytical script is:
 
-code/Data & Results.py
+Data & Results.py
 
-The workflow consists of four principal data-processing phases followed by automated analysis and figure generation.
+The workflow consists of four principal data-processing phases followed by analytical processing and visualization.
 
 Phase 1 — RIS parsing and bibliographic extraction
 
@@ -131,9 +115,9 @@ abstract
 keywords
 ISSN
 
-The resulting intermediate dataset is stored as:
+The resulting intermediate dataset is stored in:
 
-data/Phase1.xlsx
+Phase1.xlsx
 Phase 2 — OpenAlex metadata enrichment
 
 The second stage performs DOI-based metadata enrichment using the OpenAlex API.
@@ -155,10 +139,10 @@ referenced works
 retraction status
 language
 
-The enriched dataset is stored as:
+The enriched dataset is stored in:
 
-data/Phase2.xlsx
-Phase 3 — NLP abstract mining and thematic classification
+Phase2.xlsx
+Phase 3 — Text mining and thematic classification
 
 The third stage applies rule-based natural-language-processing procedures to abstracts and bibliographic text.
 
@@ -185,9 +169,9 @@ Indigenous-dimension identification
 gender-dimension identification
 community-participation identification
 
-The resulting dataset is stored as:
+The resulting dataset is stored in:
 
-data/Phase3.xlsx
+Phase3.xlsx
 Phase 4 — Final analytical dataset
 
 The fourth stage constructs the final analytical dataset and derives additional publication-level variables, including:
@@ -201,16 +185,14 @@ keyword count
 abstract length
 correspondence between author country and study country
 
-The final structured dataset is stored as:
+The final structured dataset is stored in:
 
-data/Final_Dataset.xlsx
+Final_Dataset.xlsx
 Analytical outputs
 
-The analytical pipeline includes automated generation of 47 figures covering multiple dimensions of the BGR research landscape.
+The analytical workflow was used to characterize multiple dimensions of the BGR research landscape, including:
 
-The outputs include:
-
-temporal evolution of publication output
+temporal evolution
 cumulative research growth
 citation dynamics
 international collaboration
@@ -233,19 +215,17 @@ gender dimensions
 community participation
 thematic and interdisciplinary relationships
 
-The generated outputs are organized in the:
-
-results/
-
-directory.
+The resulting figures, tables and analytical outputs correspond to the analyses reported in the associated study.
 
 Software and dependencies
 
 The computational workflow was developed in Python.
 
 Pipeline version
+
 1.0.0
-Python libraries
+
+Python packages
 
 The workflow uses the following Python packages:
 
@@ -261,20 +241,9 @@ networkx
 matplotlib-venn
 kaleido
 
-Standard Python libraries used by the workflow include:
+Standard Python libraries are also used for file management, text processing, logging, date handling and data structures.
 
-os
-sys
-re
-json
-time
-logging
-datetime
-collections
-pathlib
-typing
-
-The source script does not currently pin exact package versions. Exact dependency versions should therefore be recorded in a requirements.txt file for each formal repository release.
+The current source code does not pin exact package versions. Exact dependency versions should therefore be recorded in a requirements.txt file for each formal repository release.
 
 Computational environment
 
@@ -282,19 +251,17 @@ The workflow was developed and executed using Python and Visual Studio Code.
 
 The main computational pipeline is contained in:
 
-code/Data & Results.py
+Data & Results.py
 
-Input and output paths are defined within the script and should be adapted to the local computing environment before execution.
+Input and output paths defined in the script may require adjustment to the local computing environment before execution.
 
 Reproducibility
 
-Publication identification, relevance assessment and eligibility screening were performed manually before computational processing.
+Publication identification, relevance assessment and eligibility screening were performed manually.
 
-The Python workflow was applied only after construction of the final 1,475-publication corpus.
+The Python workflow was applied only after construction of the final 1,475-publication corpus and was used for:
 
-The computational workflow includes:
-
-bibliographic record parsing;
+bibliographic processing;
 DOI-based metadata enrichment;
 abstract retrieval and reconstruction;
 keyword harmonization;
@@ -308,38 +275,42 @@ policy and social-dimension classification;
 final dataset construction;
 statistical analysis;
 collaboration and thematic network analysis; and
-figure generation.
+visualization.
 
-The code/, data/ and results/ directories collectively provide the materials required to inspect the analytical workflow and reproduce the reported computational analyses.
+The archive therefore provides the principal computational materials required to inspect the data-processing and analytical workflow associated with the study.
 
 Data availability
 
-The EndNote library containing the publications retained in the final analytical corpus, together with their available bibliographic information and article abstracts, is provided in the data/ directory.
+The EndNote library containing the publications retained in the final analytical corpus, together with their available bibliographic information and article abstracts, is included in the compressed archive.
 
-The structured analytical datasets generated from this corpus are also provided, including the intermediate Phase 1–3 datasets and the final analytical dataset.
+The archive also contains the intermediate datasets and the final analytical dataset used in the study.
 
 Bibliographic metadata retrieved from external services, including OpenAlex, remain subject to the terms and conditions of the respective data providers.
 
-No full-text article collection is included as part of the analytical dataset.
+No full-text article collection is intended to be distributed as part of the analytical dataset.
 
 Code availability
 
-The Python code used for bibliographic processing, DOI-based metadata enrichment, data extraction and completion, abstract mining, text classification, dataset construction, statistical analysis, network analysis and visualization is provided in:
+The Python code used for bibliographic processing, OpenAlex enrichment, data extraction and completion, text mining, dataset construction, statistical analysis, network analysis and visualization is provided in:
 
-code/Data & Results.py
+Data & Results.py
 
-The code corresponds to Pipeline Version 1.0.0 and is intended to support inspection and reproduction of the principal data-processing and analytical procedures reported in the study.
+within the associated study archive.
+
+Pipeline version: 1.0.0
 
 Data-use and redistribution
 
-No full-text article files are intentionally distributed as part of the analytical repository.
+No full-text article files are intentionally distributed as part of the study materials.
 
-Bibliographic records, abstracts and metadata originating from external services remain subject to the terms, licensing conditions and redistribution policies of the respective sources.
+Bibliographic records, abstracts and externally retrieved metadata remain subject to the terms, licensing conditions and redistribution policies of their respective sources.
 
 Citation
 
-Please cite the associated publication when using the literature corpus, analytical dataset, code or results provided in this repository.
+Please cite the associated publication when using the publication corpus, analytical datasets, code or other study materials provided in this repository.
 
-Repository version
+Repository
 
-BGR Literature Analysis — Pipeline Version 1.0.0
+Sustainability through Governance, Resilience, and Biodiversity
+
+https://github.com/PayamEbrahimi/Sustainability-through-Governance-Resilience-and-Biodiversity
